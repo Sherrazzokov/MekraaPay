@@ -1,1 +1,1 @@
-# MekraaPay
+# Mekra-pay
